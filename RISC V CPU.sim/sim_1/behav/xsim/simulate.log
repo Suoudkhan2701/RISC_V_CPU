@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+Time=0 | PC=xxxxxxxx | Instr=xxxxxxxx
+Time=5000 | PC=00000000 | Instr=xxxxxxxx
+Time=15000 | PC=xxxxxxxx | Instr=00000000
+Time=25000 | PC=xxxxxxxx | Instr=xxxxxxxx
